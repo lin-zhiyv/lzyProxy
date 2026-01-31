@@ -1,0 +1,5 @@
+Django==4.2.8
+mitmproxy==10.3.0
+websocket-client==1.8.0
+tornado==6.4
+djangorestframework==3.15.2
