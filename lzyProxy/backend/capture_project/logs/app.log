@@ -1,0 +1,1085 @@
+2026-03-29 21:45:14,870 [INFO] django.utils.autoreload autoreload Watching for file changes with StatReloader
+2026-03-29 21:45:23,722 [INFO] django.utils.autoreload autoreload G:\py_program\bishe\backend\capture_project\capture\views.py changed, reloading.
+2026-03-29 21:45:24,539 [INFO] django.utils.autoreload autoreload Watching for file changes with StatReloader
+2026-03-29 21:45:47,134 [INFO] django.utils.autoreload autoreload G:\py_program\bishe\backend\capture_project\capture\views.py changed, reloading.
+2026-03-29 21:45:47,945 [INFO] django.utils.autoreload autoreload Watching for file changes with StatReloader
+2026-03-29 21:46:00,066 [INFO] django.utils.autoreload autoreload G:\py_program\bishe\backend\capture_project\capture\views.py changed, reloading.
+2026-03-29 21:46:00,866 [INFO] django.utils.autoreload autoreload Watching for file changes with StatReloader
+2026-03-29 21:46:11,867 [INFO] django.utils.autoreload autoreload G:\py_program\bishe\backend\capture_project\capture\views.py changed, reloading.
+2026-03-29 21:46:12,694 [INFO] django.utils.autoreload autoreload Watching for file changes with StatReloader
+2026-03-29 21:46:21,274 [INFO] django.utils.autoreload autoreload G:\py_program\bishe\backend\capture_project\capture\views.py changed, reloading.
+2026-03-29 21:46:22,101 [INFO] django.utils.autoreload autoreload Watching for file changes with StatReloader
+2026-03-29 21:46:35,355 [INFO] django.utils.autoreload autoreload G:\py_program\bishe\backend\capture_project\capture\views.py changed, reloading.
+2026-03-29 21:46:36,169 [INFO] django.utils.autoreload autoreload Watching for file changes with StatReloader
+2026-03-29 21:47:04,603 [INFO] django.utils.autoreload autoreload G:\py_program\bishe\backend\capture_project\capture\views.py changed, reloading.
+2026-03-29 21:47:05,397 [INFO] django.utils.autoreload autoreload Watching for file changes with StatReloader
+2026-03-29 21:47:17,530 [INFO] django.utils.autoreload autoreload G:\py_program\bishe\backend\capture_project\capture\views.py changed, reloading.
+2026-03-29 21:47:18,371 [INFO] django.utils.autoreload autoreload Watching for file changes with StatReloader
+2026-03-29 21:47:27,047 [INFO] django.utils.autoreload autoreload G:\py_program\bishe\backend\capture_project\capture\views.py changed, reloading.
+2026-03-29 21:47:27,882 [INFO] django.utils.autoreload autoreload Watching for file changes with StatReloader
+2026-03-29 21:47:43,461 [INFO] django.utils.autoreload autoreload G:\py_program\bishe\backend\capture_project\capture\views.py changed, reloading.
+2026-03-29 21:47:44,265 [INFO] django.utils.autoreload autoreload Watching for file changes with StatReloader
+2026-03-29 21:47:48,234 [INFO] django.utils.autoreload autoreload G:\py_program\bishe\backend\capture_project\capture\views.py changed, reloading.
+2026-03-29 21:47:49,024 [INFO] django.utils.autoreload autoreload Watching for file changes with StatReloader
+2026-03-29 21:48:29,282 [INFO] django.utils.autoreload autoreload G:\py_program\bishe\backend\capture_project\capture\views.py changed, reloading.
+2026-03-29 21:48:30,114 [INFO] django.utils.autoreload autoreload Watching for file changes with StatReloader
+2026-03-29 21:48:43,433 [INFO] django.utils.autoreload autoreload G:\py_program\bishe\backend\capture_project\capture\views.py changed, reloading.
+2026-03-29 21:48:44,244 [INFO] django.utils.autoreload autoreload Watching for file changes with StatReloader
+2026-03-29 22:26:54,126 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-03-29 22:26:55,357 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-03-29 22:26:56,309 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-03-29 22:26:57,415 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-03-29 22:26:58,582 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-03-29 22:26:59,569 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-03-29 22:27:00,809 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-03-29 22:27:03,899 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-03-29 22:27:05,119 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-03-29 22:27:05,637 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-03-29 22:27:06,140 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-03-29 22:27:06,477 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-03-29 22:27:06,831 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-03-29 22:27:07,172 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-03-29 22:27:07,516 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-03-29 22:27:07,929 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-03-29 22:27:08,291 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-03-29 22:27:08,617 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-03-29 22:27:08,941 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-03-29 22:27:09,388 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-03-29 22:27:09,859 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-03-29 22:27:10,233 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-03-29 22:27:10,615 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-03-29 22:27:10,993 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-03-29 22:27:11,396 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-03-29 22:27:11,763 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-03-29 22:27:12,109 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-03-29 22:27:12,445 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-03-29 22:27:12,825 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-03-29 22:27:13,218 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-03-29 22:27:13,672 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-03-29 22:27:14,044 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-03-29 22:27:14,400 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-03-29 22:27:14,935 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-03-29 22:27:15,460 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-03-29 22:27:15,844 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-03-29 22:27:16,217 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-03-29 22:27:16,559 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-03-29 22:27:20,274 [WARNING] django.request log Unauthorized: /api/users/logout/
+2026-03-29 22:27:24,152 [INFO] capture views Login attempt - username: 1234
+2026-03-29 22:27:24,676 [INFO] capture views Login successful - user_id: 3, username: 1234
+2026-03-29 22:27:28,208 [INFO] capture views Start task attempt - task_id: 6, task_name: 未命名任务, current_status: 已停止
+2026-03-29 22:27:28,259 [INFO] capture views Task started successfully - task_id: 6, process_id: 35996, port: 9205
+2026-03-29 22:28:31,752 [ERROR] django.request log Internal Server Error: /api/tasks/6/
+Traceback (most recent call last):
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\pymysql\connections.py", line 789, in _read_bytes
+    data = self._rfile.read(num_bytes)
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\socket.py", line 705, in readinto
+    return self._sock.recv_into(b)
+TimeoutError: [WinError 10060] 由于连接方在一段时间后没有正确答复或连接的主机没有反应，连接尝试失败。
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\backends\utils.py", line 89, in _execute
+    return self.cursor.execute(sql, params)
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\backends\mysql\base.py", line 75, in execute
+    return self.cursor.execute(query, args)
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\pymysql\cursors.py", line 153, in execute
+    result = self._query(query)
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\pymysql\cursors.py", line 322, in _query
+    conn.query(q)
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\pymysql\connections.py", line 575, in query
+    self._affected_rows = self._read_query_result(unbuffered=unbuffered)
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\pymysql\connections.py", line 826, in _read_query_result
+    result.read()
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\pymysql\connections.py", line 1203, in read
+    first_packet = self.connection._read_packet()
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\pymysql\connections.py", line 751, in _read_packet
+    packet_header = self._read_bytes(4)
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\pymysql\connections.py", line 795, in _read_bytes
+    raise err.OperationalError(
+pymysql.err.OperationalError: (2013, 'Lost connection to MySQL server during query ([WinError 10060] 由于连接方在一段时间后没有正确答复或连接的主机没有反应，连接尝试失败。)')
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\django\views\decorators\csrf.py", line 56, in wrapper_view
+    return view_func(*args, **kwargs)
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\rest_framework\viewsets.py", line 125, in view
+    return self.dispatch(request, *args, **kwargs)
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\rest_framework\views.py", line 515, in dispatch
+    response = self.handle_exception(exc)
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\rest_framework\views.py", line 475, in handle_exception
+    self.raise_uncaught_exception(exc)
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\rest_framework\views.py", line 486, in raise_uncaught_exception
+    raise exc
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\rest_framework\views.py", line 512, in dispatch
+    response = handler(request, *args, **kwargs)
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\rest_framework\mixins.py", line 54, in retrieve
+    instance = self.get_object()
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\rest_framework\generics.py", line 100, in get_object
+    obj = get_object_or_404(queryset, **filter_kwargs)
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\rest_framework\generics.py", line 19, in get_object_or_404
+    return _get_object_or_404(queryset, *filter_args, **filter_kwargs)
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\django\shortcuts.py", line 85, in get_object_or_404
+    return queryset.get(*args, **kwargs)
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\models\query.py", line 633, in get
+    num = len(clone)
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\models\query.py", line 380, in __len__
+    self._fetch_all()
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\models\query.py", line 1881, in _fetch_all
+    self._result_cache = list(self._iterable_class(self))
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\models\query.py", line 91, in __iter__
+    results = compiler.execute_sql(
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\models\sql\compiler.py", line 1562, in execute_sql
+    cursor.execute(sql, params)
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\backends\utils.py", line 102, in execute
+    return super().execute(sql, params)
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\backends\utils.py", line 67, in execute
+    return self._execute_with_wrappers(
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\backends\utils.py", line 80, in _execute_with_wrappers
+    return executor(sql, params, many, context)
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\backends\utils.py", line 84, in _execute
+    with self.db.wrap_database_errors:
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\utils.py", line 91, in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\backends\utils.py", line 89, in _execute
+    return self.cursor.execute(sql, params)
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\backends\mysql\base.py", line 75, in execute
+    return self.cursor.execute(query, args)
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\pymysql\cursors.py", line 153, in execute
+    result = self._query(query)
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\pymysql\cursors.py", line 322, in _query
+    conn.query(q)
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\pymysql\connections.py", line 575, in query
+    self._affected_rows = self._read_query_result(unbuffered=unbuffered)
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\pymysql\connections.py", line 826, in _read_query_result
+    result.read()
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\pymysql\connections.py", line 1203, in read
+    first_packet = self.connection._read_packet()
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\pymysql\connections.py", line 751, in _read_packet
+    packet_header = self._read_bytes(4)
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\pymysql\connections.py", line 795, in _read_bytes
+    raise err.OperationalError(
+django.db.utils.OperationalError: (2013, 'Lost connection to MySQL server during query ([WinError 10060] 由于连接方在一段时间后没有正确答复或连接的主机没有反应，连接尝试失败。)')
+2026-03-29 22:29:30,669 [ERROR] django.request log Internal Server Error: /api/tasks/6/stop/
+Traceback (most recent call last):
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\pymysql\connections.py", line 789, in _read_bytes
+    data = self._rfile.read(num_bytes)
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\socket.py", line 705, in readinto
+    return self._sock.recv_into(b)
+TimeoutError: [WinError 10060] 由于连接方在一段时间后没有正确答复或连接的主机没有反应，连接尝试失败。
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\backends\utils.py", line 89, in _execute
+    return self.cursor.execute(sql, params)
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\backends\mysql\base.py", line 75, in execute
+    return self.cursor.execute(query, args)
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\pymysql\cursors.py", line 153, in execute
+    result = self._query(query)
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\pymysql\cursors.py", line 322, in _query
+    conn.query(q)
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\pymysql\connections.py", line 575, in query
+    self._affected_rows = self._read_query_result(unbuffered=unbuffered)
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\pymysql\connections.py", line 826, in _read_query_result
+    result.read()
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\pymysql\connections.py", line 1203, in read
+    first_packet = self.connection._read_packet()
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\pymysql\connections.py", line 751, in _read_packet
+    packet_header = self._read_bytes(4)
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\pymysql\connections.py", line 795, in _read_bytes
+    raise err.OperationalError(
+pymysql.err.OperationalError: (2013, 'Lost connection to MySQL server during query ([WinError 10060] 由于连接方在一段时间后没有正确答复或连接的主机没有反应，连接尝试失败。)')
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\django\views\decorators\csrf.py", line 56, in wrapper_view
+    return view_func(*args, **kwargs)
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\rest_framework\viewsets.py", line 125, in view
+    return self.dispatch(request, *args, **kwargs)
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\rest_framework\views.py", line 515, in dispatch
+    response = self.handle_exception(exc)
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\rest_framework\views.py", line 475, in handle_exception
+    self.raise_uncaught_exception(exc)
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\rest_framework\views.py", line 486, in raise_uncaught_exception
+    raise exc
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\rest_framework\views.py", line 512, in dispatch
+    response = handler(request, *args, **kwargs)
+  File "G:\py_program\bishe\backend\capture_project\capture\views.py", line 144, in stop
+    task = self.get_object()
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\rest_framework\generics.py", line 100, in get_object
+    obj = get_object_or_404(queryset, **filter_kwargs)
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\rest_framework\generics.py", line 19, in get_object_or_404
+    return _get_object_or_404(queryset, *filter_args, **filter_kwargs)
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\django\shortcuts.py", line 85, in get_object_or_404
+    return queryset.get(*args, **kwargs)
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\models\query.py", line 633, in get
+    num = len(clone)
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\models\query.py", line 380, in __len__
+    self._fetch_all()
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\models\query.py", line 1881, in _fetch_all
+    self._result_cache = list(self._iterable_class(self))
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\models\query.py", line 91, in __iter__
+    results = compiler.execute_sql(
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\models\sql\compiler.py", line 1562, in execute_sql
+    cursor.execute(sql, params)
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\backends\utils.py", line 102, in execute
+    return super().execute(sql, params)
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\backends\utils.py", line 67, in execute
+    return self._execute_with_wrappers(
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\backends\utils.py", line 80, in _execute_with_wrappers
+    return executor(sql, params, many, context)
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\backends\utils.py", line 84, in _execute
+    with self.db.wrap_database_errors:
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\utils.py", line 91, in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\backends\utils.py", line 89, in _execute
+    return self.cursor.execute(sql, params)
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\backends\mysql\base.py", line 75, in execute
+    return self.cursor.execute(query, args)
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\pymysql\cursors.py", line 153, in execute
+    result = self._query(query)
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\pymysql\cursors.py", line 322, in _query
+    conn.query(q)
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\pymysql\connections.py", line 575, in query
+    self._affected_rows = self._read_query_result(unbuffered=unbuffered)
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\pymysql\connections.py", line 826, in _read_query_result
+    result.read()
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\pymysql\connections.py", line 1203, in read
+    first_packet = self.connection._read_packet()
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\pymysql\connections.py", line 751, in _read_packet
+    packet_header = self._read_bytes(4)
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\pymysql\connections.py", line 795, in _read_bytes
+    raise err.OperationalError(
+django.db.utils.OperationalError: (2013, 'Lost connection to MySQL server during query ([WinError 10060] 由于连接方在一段时间后没有正确答复或连接的主机没有反应，连接尝试失败。)')
+2026-03-29 22:30:59,085 [ERROR] django.request log Internal Server Error: /api/requests/
+Traceback (most recent call last):
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\pymysql\connections.py", line 789, in _read_bytes
+    data = self._rfile.read(num_bytes)
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\socket.py", line 705, in readinto
+    return self._sock.recv_into(b)
+TimeoutError: [WinError 10060] 由于连接方在一段时间后没有正确答复或连接的主机没有反应，连接尝试失败。
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\backends\utils.py", line 89, in _execute
+    return self.cursor.execute(sql, params)
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\backends\mysql\base.py", line 75, in execute
+    return self.cursor.execute(query, args)
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\pymysql\cursors.py", line 153, in execute
+    result = self._query(query)
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\pymysql\cursors.py", line 322, in _query
+    conn.query(q)
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\pymysql\connections.py", line 575, in query
+    self._affected_rows = self._read_query_result(unbuffered=unbuffered)
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\pymysql\connections.py", line 826, in _read_query_result
+    result.read()
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\pymysql\connections.py", line 1203, in read
+    first_packet = self.connection._read_packet()
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\pymysql\connections.py", line 751, in _read_packet
+    packet_header = self._read_bytes(4)
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\pymysql\connections.py", line 795, in _read_bytes
+    raise err.OperationalError(
+pymysql.err.OperationalError: (2013, 'Lost connection to MySQL server during query ([WinError 10060] 由于连接方在一段时间后没有正确答复或连接的主机没有反应，连接尝试失败。)')
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\django\views\decorators\csrf.py", line 56, in wrapper_view
+    return view_func(*args, **kwargs)
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\rest_framework\viewsets.py", line 125, in view
+    return self.dispatch(request, *args, **kwargs)
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\rest_framework\views.py", line 515, in dispatch
+    response = self.handle_exception(exc)
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\rest_framework\views.py", line 475, in handle_exception
+    self.raise_uncaught_exception(exc)
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\rest_framework\views.py", line 486, in raise_uncaught_exception
+    raise exc
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\rest_framework\views.py", line 503, in dispatch
+    self.initial(request, *args, **kwargs)
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\rest_framework\views.py", line 420, in initial
+    self.perform_authentication(request)
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\rest_framework\views.py", line 330, in perform_authentication
+    request.user
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\rest_framework\request.py", line 232, in user
+    self._authenticate()
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\rest_framework\request.py", line 385, in _authenticate
+    user_auth_tuple = authenticator.authenticate(self)
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\rest_framework_simplejwt\authentication.py", line 51, in authenticate
+    return self.get_user(validated_token), validated_token
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\rest_framework_simplejwt\authentication.py", line 132, in get_user
+    user = self.user_model.objects.get(**{api_settings.USER_ID_FIELD: user_id})
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\models\query.py", line 633, in get
+    num = len(clone)
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\models\query.py", line 380, in __len__
+    self._fetch_all()
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\models\query.py", line 1881, in _fetch_all
+    self._result_cache = list(self._iterable_class(self))
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\models\query.py", line 91, in __iter__
+    results = compiler.execute_sql(
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\models\sql\compiler.py", line 1562, in execute_sql
+    cursor.execute(sql, params)
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\backends\utils.py", line 102, in execute
+    return super().execute(sql, params)
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\backends\utils.py", line 67, in execute
+    return self._execute_with_wrappers(
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\backends\utils.py", line 80, in _execute_with_wrappers
+    return executor(sql, params, many, context)
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\backends\utils.py", line 84, in _execute
+    with self.db.wrap_database_errors:
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\utils.py", line 91, in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\backends\utils.py", line 89, in _execute
+    return self.cursor.execute(sql, params)
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\backends\mysql\base.py", line 75, in execute
+    return self.cursor.execute(query, args)
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\pymysql\cursors.py", line 153, in execute
+    result = self._query(query)
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\pymysql\cursors.py", line 322, in _query
+    conn.query(q)
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\pymysql\connections.py", line 575, in query
+    self._affected_rows = self._read_query_result(unbuffered=unbuffered)
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\pymysql\connections.py", line 826, in _read_query_result
+    result.read()
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\pymysql\connections.py", line 1203, in read
+    first_packet = self.connection._read_packet()
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\pymysql\connections.py", line 751, in _read_packet
+    packet_header = self._read_bytes(4)
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\pymysql\connections.py", line 795, in _read_bytes
+    raise err.OperationalError(
+django.db.utils.OperationalError: (2013, 'Lost connection to MySQL server during query ([WinError 10060] 由于连接方在一段时间后没有正确答复或连接的主机没有反应，连接尝试失败。)')
+2026-03-29 22:32:19,053 [INFO] django.utils.autoreload autoreload G:\py_program\bishe\backend\capture_project\capture\models.py changed, reloading.
+2026-03-29 22:32:22,373 [INFO] django.utils.autoreload autoreload Watching for file changes with StatReloader
+2026-03-29 22:40:24,531 [INFO] django.utils.autoreload autoreload Watching for file changes with StatReloader
+2026-03-29 23:00:27,624 [INFO] capture views Start task attempt - task_id: 6, task_name: 未命名任务, current_status: 运行中
+2026-03-29 23:00:27,627 [WARNING] capture views Start task failed - task already running: task_id: 6
+2026-03-29 23:00:27,634 [WARNING] django.request log Bad Request: /api/tasks/6/start/
+2026-03-29 23:00:32,108 [INFO] capture views Start task attempt - task_id: 5, task_name: 未命名任务, current_status: 已停止
+2026-03-29 23:00:32,152 [INFO] capture views Task started successfully - task_id: 5, process_id: 7040, port: 8311
+2026-03-29 23:04:03,374 [INFO] capture views Stop task attempt - task_id: 5, task_name: 未命名任务, current_status: 运行中
+2026-03-29 23:04:03,377 [ERROR] capture views Stop task failed - task_id: 5, error: [WinError 87] 参数错误。
+2026-03-29 23:04:03,378 [ERROR] django.request log Internal Server Error: /api/tasks/5/stop/
+2026-03-29 23:04:07,533 [INFO] capture views Stop task attempt - task_id: 5, task_name: 未命名任务, current_status: 运行中
+2026-03-29 23:04:07,534 [ERROR] capture views Stop task failed - task_id: 5, error: [WinError 87] 参数错误。
+2026-03-29 23:04:07,536 [ERROR] django.request log Internal Server Error: /api/tasks/5/stop/
+2026-03-29 23:07:01,847 [INFO] django.utils.autoreload autoreload G:\py_program\bishe\backend\capture_project\capture\views.py changed, reloading.
+2026-03-29 23:07:02,832 [INFO] django.utils.autoreload autoreload Watching for file changes with StatReloader
+2026-03-29 23:07:15,437 [INFO] django.utils.autoreload autoreload G:\py_program\bishe\backend\capture_project\capture\views.py changed, reloading.
+2026-03-29 23:07:16,462 [INFO] django.utils.autoreload autoreload Watching for file changes with StatReloader
+2026-03-29 23:11:10,501 [INFO] django.utils.autoreload autoreload Watching for file changes with StatReloader
+2026-03-29 23:16:55,563 [INFO] django.utils.autoreload autoreload G:\py_program\bishe\backend\capture_project\capture\views.py changed, reloading.
+2026-03-29 23:16:56,610 [INFO] django.utils.autoreload autoreload Watching for file changes with StatReloader
+2026-03-29 23:21:47,640 [INFO] django.utils.autoreload autoreload Watching for file changes with StatReloader
+2026-03-29 23:22:13,705 [INFO] capture views Stop task attempt - task_id: 5, task_name: 未命名任务, current_status: running
+2026-03-29 23:22:14,141 [INFO] capture views Task stopped successfully - task_id: 5
+2026-03-29 23:22:15,331 [INFO] capture views Stop task attempt - task_id: 6, task_name: 未命名任务, current_status: running
+2026-03-29 23:22:15,753 [INFO] capture views Task stopped successfully - task_id: 6
+2026-03-29 23:22:16,595 [INFO] capture views Stop task attempt - task_id: 3, task_name: 未命名任务, current_status: running
+2026-03-29 23:22:16,997 [INFO] capture views Task stopped successfully - task_id: 3
+2026-03-29 23:22:30,071 [INFO] capture views Start task attempt - task_id: 5, task_name: 未命名任务, current_status: stopped
+2026-03-29 23:22:30,342 [INFO] capture views Task started successfully - task_id: 5, process_id: 39976, port: 8311
+2026-03-29 23:27:28,570 [WARNING] django.request log Unauthorized: /api/tasks/5/
+2026-03-29 23:27:29,518 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-03-29 23:27:30,486 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-03-29 23:27:31,337 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-03-29 23:27:32,345 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-03-29 23:27:33,476 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-03-29 23:27:34,573 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-03-29 23:27:35,684 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-03-29 23:27:36,836 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-03-29 23:27:38,039 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-03-29 23:27:39,274 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-03-29 23:27:40,373 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-03-29 23:27:41,588 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-03-29 23:27:42,673 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-03-29 23:27:43,670 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-03-29 23:27:44,939 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-03-29 23:27:46,145 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-03-29 23:27:47,214 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-03-29 23:27:48,346 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-03-29 23:27:49,606 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-03-29 23:27:50,671 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-03-29 23:27:52,162 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-03-29 23:27:53,258 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-03-29 23:27:54,410 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-03-29 23:27:55,794 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-03-29 23:27:57,088 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-03-29 23:27:58,275 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-03-29 23:27:59,784 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-03-29 23:28:01,148 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-03-29 23:28:02,506 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-03-29 23:28:03,771 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-03-29 23:28:05,331 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-03-29 23:28:06,717 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-03-29 23:28:08,114 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-03-29 23:28:09,449 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-03-29 23:28:11,060 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-03-29 23:28:12,019 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-03-29 23:28:13,355 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-03-29 23:28:14,718 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-03-29 23:28:15,870 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-03-29 23:28:17,173 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-03-29 23:28:18,436 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-03-29 23:28:19,567 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-03-29 23:28:20,505 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-03-29 23:28:21,640 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-03-29 23:28:23,099 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-03-29 23:28:24,219 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-03-29 23:28:25,365 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-03-29 23:28:26,742 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-03-29 23:28:28,064 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-03-29 23:28:29,323 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-03-29 23:28:30,495 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-03-29 23:28:31,545 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-03-29 23:28:32,578 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-03-29 23:28:33,728 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-03-29 23:28:34,863 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-03-29 23:28:36,112 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-03-29 23:28:37,358 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-03-29 23:28:38,526 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-03-29 23:28:39,540 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-03-29 23:28:40,756 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-03-29 23:28:41,851 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-03-29 23:28:43,068 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-03-29 23:28:44,252 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-03-29 23:28:45,393 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-03-29 23:28:46,722 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-03-29 23:28:47,797 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-03-29 23:28:49,022 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-03-29 23:28:50,388 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-03-29 23:28:51,623 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-03-29 23:28:52,782 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-03-29 23:28:54,097 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-03-29 23:28:55,334 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-03-29 23:28:56,649 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-03-29 23:28:58,119 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-03-29 23:28:59,199 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-03-29 23:29:00,369 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-03-29 23:29:01,685 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-03-29 23:29:02,915 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-03-29 23:29:04,065 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-03-29 23:29:05,329 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-03-29 23:29:06,523 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-03-29 23:29:07,627 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-03-29 23:29:08,880 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-03-29 23:29:10,120 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-03-29 23:29:11,127 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-03-29 23:29:12,400 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-03-29 23:29:13,565 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-03-29 23:29:14,880 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-03-29 23:29:16,173 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-03-29 23:29:17,420 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-03-29 23:29:18,739 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-03-29 23:29:19,939 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-03-29 23:29:21,163 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-03-29 23:29:22,366 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-03-29 23:29:23,514 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-03-29 23:29:24,570 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-03-29 23:29:25,947 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-03-29 23:29:27,414 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-03-29 23:29:28,721 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-03-29 23:29:29,917 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-03-29 23:29:31,009 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-03-29 23:29:32,327 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-03-29 23:29:33,542 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-03-29 23:29:34,841 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-03-29 23:29:36,119 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-03-29 23:29:37,309 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-03-29 23:29:38,637 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-03-29 23:29:39,920 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-03-29 23:29:41,123 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-03-29 23:29:42,709 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-03-29 23:29:44,082 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-03-29 23:29:45,570 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-03-29 23:29:46,886 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-03-29 23:29:48,187 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-03-29 23:29:49,561 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-03-29 23:29:50,729 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-03-29 23:29:51,882 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-03-29 23:29:53,293 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-03-29 23:29:54,717 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-03-29 23:29:56,049 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-03-29 23:29:57,669 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-03-29 23:29:58,958 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-03-29 23:30:28,822 [INFO] capture views Login attempt - username: 1234
+2026-03-29 23:30:29,349 [INFO] capture views Login successful - user_id: 3, username: 1234
+2026-03-29 23:30:41,363 [INFO] capture views Stop task attempt - task_id: 5, task_name: 未命名任务, current_status: running
+2026-03-29 23:30:41,739 [INFO] capture views Task stopped successfully - task_id: 5
+2026-03-29 23:30:43,830 [INFO] capture views Start task attempt - task_id: 5, task_name: 未命名任务, current_status: stopped
+2026-03-29 23:30:43,871 [INFO] capture views Task started successfully - task_id: 5, process_id: 22888, port: 8311
+2026-03-29 23:41:32,381 [INFO] capture views Stop task attempt - task_id: 5, task_name: 未命名任务, current_status: running
+2026-03-29 23:41:32,757 [INFO] capture views Task stopped successfully - task_id: 5
+2026-03-29 23:41:44,381 [INFO] capture views Start task attempt - task_id: 5, task_name: 未命名任务, current_status: stopped
+2026-03-29 23:41:44,431 [INFO] capture views Task started successfully - task_id: 5, process_id: 12668, port: 8311
+2026-03-29 23:46:31,387 [INFO] django.utils.autoreload autoreload Watching for file changes with StatReloader
+2026-03-29 23:47:32,469 [INFO] capture views User logged out - username: 1234
+2026-03-29 23:47:39,881 [INFO] capture views Login attempt - username: 1234
+2026-03-29 23:47:49,581 [INFO] capture views Login successful - user_id: 3, username: 1234
+2026-03-29 23:47:52,508 [INFO] capture views Login attempt - username: 1234
+2026-03-29 23:47:58,652 [INFO] capture views Login successful - user_id: 3, username: 1234
+2026-03-29 23:47:58,888 [ERROR] django.request log Internal Server Error: /api/tasks/
+Traceback (most recent call last):
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\backends\base\base.py", line 289, in ensure_connection
+    self.connect()
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\django\utils\asyncio.py", line 26, in inner
+    return func(*args, **kwargs)
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\backends\base\base.py", line 270, in connect
+    self.connection = self.get_new_connection(conn_params)
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\django\utils\asyncio.py", line 26, in inner
+    return func(*args, **kwargs)
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\backends\mysql\base.py", line 247, in get_new_connection
+    connection = Database.connect(**conn_params)
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\pymysql\connections.py", line 365, in __init__
+    self.connect()
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\pymysql\connections.py", line 681, in connect
+    self._request_authentication()
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\pymysql\connections.py", line 958, in _request_authentication
+    auth_packet = self._read_packet()
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\pymysql\connections.py", line 751, in _read_packet
+    packet_header = self._read_bytes(4)
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\pymysql\connections.py", line 805, in _read_bytes
+    raise err.OperationalError(
+pymysql.err.OperationalError: (2013, 'Lost connection to MySQL server during query')
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\django\views\decorators\csrf.py", line 56, in wrapper_view
+    return view_func(*args, **kwargs)
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\rest_framework\viewsets.py", line 125, in view
+    return self.dispatch(request, *args, **kwargs)
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\rest_framework\views.py", line 515, in dispatch
+    response = self.handle_exception(exc)
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\rest_framework\views.py", line 475, in handle_exception
+    self.raise_uncaught_exception(exc)
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\rest_framework\views.py", line 486, in raise_uncaught_exception
+    raise exc
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\rest_framework\views.py", line 503, in dispatch
+    self.initial(request, *args, **kwargs)
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\rest_framework\views.py", line 420, in initial
+    self.perform_authentication(request)
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\rest_framework\views.py", line 330, in perform_authentication
+    request.user
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\rest_framework\request.py", line 232, in user
+    self._authenticate()
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\rest_framework\request.py", line 385, in _authenticate
+    user_auth_tuple = authenticator.authenticate(self)
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\rest_framework_simplejwt\authentication.py", line 51, in authenticate
+    return self.get_user(validated_token), validated_token
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\rest_framework_simplejwt\authentication.py", line 132, in get_user
+    user = self.user_model.objects.get(**{api_settings.USER_ID_FIELD: user_id})
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\models\query.py", line 633, in get
+    num = len(clone)
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\models\query.py", line 380, in __len__
+    self._fetch_all()
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\models\query.py", line 1881, in _fetch_all
+    self._result_cache = list(self._iterable_class(self))
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\models\query.py", line 91, in __iter__
+    results = compiler.execute_sql(
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\models\sql\compiler.py", line 1560, in execute_sql
+    cursor = self.connection.cursor()
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\django\utils\asyncio.py", line 26, in inner
+    return func(*args, **kwargs)
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\backends\base\base.py", line 330, in cursor
+    return self._cursor()
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\backends\base\base.py", line 306, in _cursor
+    self.ensure_connection()
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\django\utils\asyncio.py", line 26, in inner
+    return func(*args, **kwargs)
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\backends\base\base.py", line 288, in ensure_connection
+    with self.wrap_database_errors:
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\utils.py", line 91, in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\backends\base\base.py", line 289, in ensure_connection
+    self.connect()
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\django\utils\asyncio.py", line 26, in inner
+    return func(*args, **kwargs)
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\backends\base\base.py", line 270, in connect
+    self.connection = self.get_new_connection(conn_params)
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\django\utils\asyncio.py", line 26, in inner
+    return func(*args, **kwargs)
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\backends\mysql\base.py", line 247, in get_new_connection
+    connection = Database.connect(**conn_params)
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\pymysql\connections.py", line 365, in __init__
+    self.connect()
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\pymysql\connections.py", line 681, in connect
+    self._request_authentication()
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\pymysql\connections.py", line 958, in _request_authentication
+    auth_packet = self._read_packet()
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\pymysql\connections.py", line 751, in _read_packet
+    packet_header = self._read_bytes(4)
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\pymysql\connections.py", line 805, in _read_bytes
+    raise err.OperationalError(
+django.db.utils.OperationalError: (2013, 'Lost connection to MySQL server during query')
+2026-03-29 23:48:07,564 [INFO] capture views Stop task attempt - task_id: 5, task_name: 未命名任务, current_status: running
+2026-03-29 23:48:07,974 [INFO] capture views Task stopped successfully - task_id: 5
+2026-03-29 23:48:11,270 [INFO] capture views Start task attempt - task_id: 5, task_name: 未命名任务, current_status: stopped
+2026-03-29 23:48:11,313 [INFO] capture views Task started successfully - task_id: 5, process_id: 43760, port: 8311
+2026-03-29 23:55:15,819 [INFO] capture views Start task attempt - task_id: 6, task_name: 未命名任务, current_status: stopped
+2026-03-29 23:55:15,858 [INFO] capture views Task started successfully - task_id: 6, process_id: 36776, port: 9205
+2026-03-30 00:26:06,041 [INFO] capture views Stop task attempt - task_id: 6, task_name: 未命名任务, current_status: stopped
+2026-03-30 00:26:06,042 [WARNING] capture views Stop task failed - task already stopped: task_id: 6
+2026-03-30 00:26:06,044 [WARNING] django.request log Bad Request: /api/tasks/6/stop/
+2026-03-30 00:26:14,041 [INFO] capture views Start task attempt - task_id: 6, task_name: 未命名任务, current_status: stopped
+2026-03-30 00:26:14,086 [INFO] capture views Task started successfully - task_id: 6, process_id: 27708, port: 9205
+2026-03-30 00:32:27,328 [INFO] django.utils.autoreload autoreload G:\py_program\bishe\backend\capture_project\capture\views.py changed, reloading.
+2026-03-30 13:05:39,700 [INFO] django.utils.autoreload autoreload Watching for file changes with StatReloader
+2026-03-30 13:07:51,950 [INFO] capture views Login attempt - username: 1234
+2026-03-30 13:07:52,666 [INFO] capture views Login successful - user_id: 3, username: 1234
+2026-03-30 13:07:57,946 [INFO] capture views Start task attempt - task_id: 4, task_name: 未命名任务, current_status: stopped
+2026-03-30 13:07:58,042 [INFO] capture views Task started successfully - task_id: 4, process_id: 25384, port: 9344
+2026-03-30 13:15:37,564 [INFO] capture views Stop task attempt - task_id: 4, task_name: 未命名任务, current_status: running
+2026-03-30 13:15:37,945 [INFO] capture views Task stopped successfully - task_id: 4
+2026-03-30 13:15:40,967 [INFO] capture views User logged out - username: 1234
+2026-03-30 13:15:50,178 [INFO] capture views Login attempt - username: 1234
+2026-03-30 13:15:50,751 [INFO] capture views Login successful - user_id: 3, username: 1234
+2026-03-30 13:15:59,432 [INFO] capture views Start task attempt - task_id: 4, task_name: 未命名任务, current_status: stopped
+2026-03-30 13:15:59,472 [INFO] capture views Task started successfully - task_id: 4, process_id: 36124, port: 9344
+2026-03-30 13:25:25,867 [INFO] capture views User logged out - username: 1234
+2026-03-30 13:25:34,631 [INFO] capture views Login attempt - username: 1234
+2026-03-30 13:25:35,245 [INFO] capture views Login successful - user_id: 3, username: 1234
+2026-03-30 13:25:36,872 [INFO] capture views Stop task attempt - task_id: 4, task_name: 未命名任务, current_status: running
+2026-03-30 13:25:37,275 [INFO] capture views Task stopped successfully - task_id: 4
+2026-03-30 13:25:46,100 [INFO] capture views Start task attempt - task_id: 6, task_name: 未命名任务, current_status: stopped
+2026-03-30 13:25:46,141 [INFO] capture views Task started successfully - task_id: 6, process_id: 38052, port: 9205
+2026-03-30 13:38:22,127 [INFO] django.utils.autoreload autoreload Watching for file changes with StatReloader
+2026-03-30 13:47:28,352 [INFO] django.utils.autoreload autoreload Watching for file changes with StatReloader
+2026-03-30 13:55:31,840 [INFO] django.utils.autoreload autoreload Watching for file changes with StatReloader
+2026-03-30 13:58:08,922 [INFO] capture views Stop task attempt - task_id: 6, task_name: 未命名任务, current_status: running
+2026-03-30 13:58:09,348 [INFO] capture views Task stopped successfully - task_id: 6
+2026-03-30 13:58:24,356 [INFO] capture views Start task attempt - task_id: 6, task_name: 未命名任务, current_status: stopped
+2026-03-30 13:58:24,400 [INFO] capture views Task started successfully - task_id: 6, process_id: 41772, port: 9205
+2026-03-30 14:03:38,480 [INFO] capture views Stop task attempt - task_id: 6, task_name: 未命名任务, current_status: running
+2026-03-30 14:03:38,871 [INFO] capture views Task stopped successfully - task_id: 6
+2026-03-30 14:03:53,589 [INFO] capture views Start task attempt - task_id: 6, task_name: 未命名任务, current_status: stopped
+2026-03-30 14:03:53,631 [INFO] capture views Task started successfully - task_id: 6, process_id: 37532, port: 9205
+2026-03-31 18:30:05,036 [INFO] django.utils.autoreload autoreload Watching for file changes with StatReloader
+2026-03-31 18:32:26,234 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-03-31 18:32:29,009 [INFO] capture views User logged out - username: anonymous
+2026-03-31 18:32:38,955 [INFO] capture views Login attempt - username: 1234
+2026-03-31 18:32:39,430 [INFO] capture views Login successful - user_id: 3, username: 1234
+2026-03-31 18:32:42,425 [INFO] capture views Stop task attempt - task_id: 6, task_name: 未命名任务, current_status: running
+2026-03-31 18:32:42,819 [INFO] capture views Task stopped successfully - task_id: 6
+2026-03-31 18:32:52,534 [INFO] capture views Start task attempt - task_id: 5, task_name: 未命名任务, current_status: stopped
+2026-03-31 18:32:52,799 [INFO] capture views Task started successfully - task_id: 5, process_id: 38080, port: 8311
+2026-03-31 18:33:48,374 [INFO] capture views Stop task attempt - task_id: 5, task_name: 未命名任务, current_status: running
+2026-03-31 18:33:48,744 [INFO] capture views Task stopped successfully - task_id: 5
+2026-03-31 18:34:02,676 [INFO] capture views Start task attempt - task_id: 5, task_name: 未命名任务, current_status: stopped
+2026-03-31 18:34:02,716 [INFO] capture views Task started successfully - task_id: 5, process_id: 43372, port: 8311
+2026-03-31 20:06:28,886 [INFO] django.utils.autoreload autoreload Watching for file changes with StatReloader
+2026-03-31 20:06:29,996 [WARNING] django.request log Not Found: /
+2026-03-31 20:06:38,856 [WARNING] django.request log Unauthorized: /api/tasks/5/
+2026-03-31 20:07:26,078 [INFO] capture views Login attempt - username: 1234
+2026-03-31 20:07:26,643 [INFO] capture views Login successful - user_id: 3, username: 1234
+2026-03-31 20:07:32,719 [INFO] capture views Stop task attempt - task_id: 5, task_name: 未命名任务, current_status: running
+2026-03-31 20:07:33,091 [INFO] capture views Task stopped successfully - task_id: 5
+2026-03-31 20:07:39,898 [INFO] capture views Start task attempt - task_id: 5, task_name: 未命名任务, current_status: stopped
+2026-03-31 20:07:39,988 [INFO] capture views Task started successfully - task_id: 5, process_id: 41980, port: 8311
+2026-03-31 20:08:43,563 [INFO] capture views Stop task attempt - task_id: 5, task_name: 未命名任务, current_status: running
+2026-03-31 20:08:43,953 [INFO] capture views Task stopped successfully - task_id: 5
+2026-03-31 20:08:45,548 [INFO] capture views Start task attempt - task_id: 5, task_name: 未命名任务, current_status: stopped
+2026-03-31 20:08:45,588 [INFO] capture views Task started successfully - task_id: 5, process_id: 29992, port: 8311
+2026-03-31 20:10:07,752 [INFO] capture views Stop task attempt - task_id: 5, task_name: 未命名任务, current_status: running
+2026-03-31 20:10:08,137 [INFO] capture views Task stopped successfully - task_id: 5
+2026-03-31 20:18:29,657 [INFO] django.utils.autoreload autoreload Watching for file changes with StatReloader
+2026-03-31 20:18:30,623 [WARNING] django.request log Not Found: /
+2026-03-31 20:18:52,793 [INFO] capture views Start task attempt - task_id: 5, task_name: 未命名任务, current_status: stopped
+2026-03-31 20:18:52,839 [INFO] capture views Task started successfully - task_id: 5, process_id: 48892, port: 8311
+2026-03-31 20:21:04,615 [INFO] django.utils.autoreload autoreload Watching for file changes with StatReloader
+2026-03-31 20:21:05,613 [WARNING] django.request log Not Found: /
+2026-03-31 20:21:20,827 [INFO] capture views Stop task attempt - task_id: 5, task_name: 未命名任务, current_status: running
+2026-03-31 20:21:21,194 [INFO] capture views Task stopped successfully - task_id: 5
+2026-03-31 20:21:25,997 [INFO] capture views Start task attempt - task_id: 5, task_name: 未命名任务, current_status: stopped
+2026-03-31 20:21:26,038 [INFO] capture views Task started successfully - task_id: 5, process_id: 49528, port: 8311
+2026-03-31 20:21:47,721 [INFO] capture views Stop task attempt - task_id: 5, task_name: 未命名任务, current_status: running
+2026-03-31 20:21:48,073 [INFO] capture views Task stopped successfully - task_id: 5
+2026-03-31 20:21:49,321 [INFO] capture views Start task attempt - task_id: 5, task_name: 未命名任务, current_status: stopped
+2026-03-31 20:21:49,362 [INFO] capture views Task started successfully - task_id: 5, process_id: 51836, port: 8311
+2026-03-31 20:22:15,295 [INFO] capture views Stop task attempt - task_id: 5, task_name: 未命名任务, current_status: running
+2026-03-31 20:22:15,664 [INFO] capture views Task stopped successfully - task_id: 5
+2026-03-31 20:25:13,637 [INFO] capture views Start task attempt - task_id: 5, task_name: 未命名任务, current_status: stopped
+2026-03-31 20:25:13,678 [INFO] capture views Task started successfully - task_id: 5, process_id: 47696, port: 8311
+2026-03-31 20:25:38,927 [WARNING] django.request log Bad Request: /api/requests/
+2026-03-31 20:25:55,032 [INFO] capture views Stop task attempt - task_id: 5, task_name: 未命名任务, current_status: running
+2026-03-31 20:25:55,437 [INFO] capture views Task stopped successfully - task_id: 5
+2026-03-31 20:26:30,585 [INFO] capture views Start task attempt - task_id: 5, task_name: 未命名任务, current_status: stopped
+2026-03-31 20:26:30,627 [INFO] capture views Task started successfully - task_id: 5, process_id: 52160, port: 8311
+2026-03-31 20:27:15,718 [INFO] capture views Stop task attempt - task_id: 5, task_name: 未命名任务, current_status: running
+2026-03-31 20:27:16,142 [INFO] capture views Task stopped successfully - task_id: 5
+2026-03-31 20:27:19,408 [INFO] capture views Start task attempt - task_id: 5, task_name: 未命名任务, current_status: stopped
+2026-03-31 20:27:19,450 [INFO] capture views Task started successfully - task_id: 5, process_id: 37916, port: 8311
+2026-03-31 20:27:44,627 [INFO] capture views Stop task attempt - task_id: 5, task_name: 未命名任务, current_status: running
+2026-03-31 20:27:44,982 [INFO] capture views Task stopped successfully - task_id: 5
+2026-03-31 20:27:53,669 [INFO] capture views Start task attempt - task_id: 5, task_name: 未命名任务, current_status: stopped
+2026-03-31 20:27:53,717 [INFO] capture views Task started successfully - task_id: 5, process_id: 33428, port: 8311
+2026-03-31 20:28:06,084 [WARNING] django.request log Bad Request: /api/requests/
+2026-03-31 20:28:58,747 [INFO] capture views Stop task attempt - task_id: 5, task_name: 未命名任务, current_status: running
+2026-03-31 20:28:59,175 [INFO] capture views Task stopped successfully - task_id: 5
+2026-03-31 20:56:34,977 [INFO] django.utils.autoreload autoreload Watching for file changes with StatReloader
+2026-03-31 20:56:35,863 [WARNING] django.request log Not Found: /
+2026-03-31 20:56:47,824 [INFO] capture views Start task attempt - task_id: 5, task_name: 未命名任务, current_status: stopped
+2026-03-31 20:56:47,868 [INFO] capture views Task started successfully - task_id: 5, process_id: 44584, port: 8311
+2026-03-31 20:57:03,703 [INFO] capture views Stop task attempt - task_id: 5, task_name: 未命名任务, current_status: running
+2026-03-31 20:57:04,102 [INFO] capture views Task stopped successfully - task_id: 5
+2026-03-31 20:57:06,469 [INFO] capture views Start task attempt - task_id: 5, task_name: 未命名任务, current_status: stopped
+2026-03-31 20:57:06,510 [INFO] capture views Task started successfully - task_id: 5, process_id: 32740, port: 8311
+2026-03-31 20:57:23,251 [INFO] capture views Stop task attempt - task_id: 5, task_name: 未命名任务, current_status: running
+2026-03-31 20:57:23,625 [INFO] capture views Task stopped successfully - task_id: 5
+2026-03-31 20:57:30,162 [INFO] capture views Start task attempt - task_id: 5, task_name: 未命名任务, current_status: stopped
+2026-03-31 20:57:30,197 [INFO] capture views Task started successfully - task_id: 5, process_id: 49876, port: 8311
+2026-03-31 20:57:47,775 [INFO] capture views Stop task attempt - task_id: 5, task_name: 未命名任务, current_status: running
+2026-03-31 20:57:48,222 [INFO] capture views Task stopped successfully - task_id: 5
+2026-03-31 21:01:35,807 [INFO] capture views Start task attempt - task_id: 5, task_name: 未命名任务, current_status: stopped
+2026-03-31 21:01:36,007 [INFO] capture views Task started successfully - task_id: 5, process_id: 49260, port: 8311
+2026-03-31 21:02:13,117 [INFO] capture views Stop task attempt - task_id: 5, task_name: 未命名任务, current_status: running
+2026-03-31 21:02:13,517 [INFO] capture views Task stopped successfully - task_id: 5
+2026-03-31 21:10:21,263 [WARNING] django.request log Unauthorized: /api/tasks/5/
+2026-03-31 21:12:28,764 [INFO] capture views Login attempt - username: 1234
+2026-03-31 21:12:29,314 [INFO] capture views Login successful - user_id: 3, username: 1234
+2026-03-31 21:12:38,667 [INFO] capture views Start task attempt - task_id: 5, task_name: 未命名任务, current_status: stopped
+2026-03-31 21:12:38,707 [INFO] capture views Task started successfully - task_id: 5, process_id: 37120, port: 8311
+2026-03-31 21:13:25,666 [INFO] capture views Stop task attempt - task_id: 5, task_name: 未命名任务, current_status: running
+2026-03-31 21:13:26,171 [INFO] capture views Task stopped successfully - task_id: 5
+2026-03-31 21:13:27,232 [INFO] capture views Start task attempt - task_id: 5, task_name: 未命名任务, current_status: stopped
+2026-03-31 21:13:27,275 [INFO] capture views Task started successfully - task_id: 5, process_id: 49688, port: 8311
+2026-03-31 21:13:51,381 [INFO] capture views Stop task attempt - task_id: 5, task_name: 未命名任务, current_status: running
+2026-03-31 21:13:51,767 [INFO] capture views Task stopped successfully - task_id: 5
+2026-03-31 21:13:52,584 [INFO] capture views Start task attempt - task_id: 5, task_name: 未命名任务, current_status: stopped
+2026-03-31 21:13:52,628 [INFO] capture views Task started successfully - task_id: 5, process_id: 37436, port: 8311
+2026-03-31 21:14:11,034 [INFO] capture views Stop task attempt - task_id: 5, task_name: 未命名任务, current_status: running
+2026-03-31 21:14:11,442 [INFO] capture views Task stopped successfully - task_id: 5
+2026-03-31 21:14:32,006 [WARNING] django.request log Bad Request: /api/rules/
+2026-03-31 21:14:53,213 [INFO] capture views Start task attempt - task_id: 5, task_name: 未命名任务, current_status: stopped
+2026-03-31 21:14:53,248 [INFO] capture views Task started successfully - task_id: 5, process_id: 45292, port: 8311
+2026-03-31 21:14:55,520 [INFO] capture views Stop task attempt - task_id: 5, task_name: 未命名任务, current_status: running
+2026-03-31 21:14:56,127 [INFO] capture views Task stopped successfully - task_id: 5
+2026-03-31 21:14:59,832 [INFO] capture views Start task attempt - task_id: 5, task_name: 未命名任务, current_status: stopped
+2026-03-31 21:14:59,869 [INFO] capture views Task started successfully - task_id: 5, process_id: 36708, port: 8311
+2026-03-31 21:17:28,635 [INFO] django.utils.autoreload autoreload Watching for file changes with StatReloader
+2026-03-31 21:17:29,670 [WARNING] django.request log Not Found: /
+2026-03-31 21:17:47,548 [INFO] capture views Stop task attempt - task_id: 5, task_name: 未命名任务, current_status: running
+2026-03-31 21:17:47,934 [INFO] capture views Task stopped successfully - task_id: 5
+2026-03-31 21:17:56,991 [INFO] capture views Start task attempt - task_id: 5, task_name: 未命名任务, current_status: stopped
+2026-03-31 21:17:57,041 [INFO] capture views Task started successfully - task_id: 5, process_id: 48264, port: 8311
+2026-03-31 21:18:07,575 [INFO] capture views Stop task attempt - task_id: 5, task_name: 未命名任务, current_status: running
+2026-03-31 21:18:07,921 [INFO] capture views Task stopped successfully - task_id: 5
+2026-03-31 21:18:19,398 [INFO] capture views Start task attempt - task_id: 6, task_name: 未命名任务, current_status: stopped
+2026-03-31 21:18:19,435 [INFO] capture views Task started successfully - task_id: 6, process_id: 44780, port: 9205
+2026-03-31 21:25:45,248 [INFO] django.utils.autoreload autoreload Watching for file changes with StatReloader
+2026-03-31 21:25:46,385 [WARNING] django.request log Not Found: /
+2026-03-31 21:25:58,437 [INFO] capture views Stop task attempt - task_id: 6, task_name: 未命名任务, current_status: running
+2026-03-31 21:25:58,887 [INFO] capture views Task stopped successfully - task_id: 6
+2026-03-31 21:26:11,876 [INFO] capture views Start task attempt - task_id: 6, task_name: 未命名任务, current_status: stopped
+2026-03-31 21:26:11,954 [INFO] capture views Task started successfully - task_id: 6, process_id: 49044, port: 9205
+2026-03-31 21:27:35,347 [INFO] capture views Stop task attempt - task_id: 6, task_name: 未命名任务, current_status: running
+2026-03-31 21:27:35,846 [INFO] capture views Task stopped successfully - task_id: 6
+2026-03-31 21:32:39,098 [INFO] django.utils.autoreload autoreload Watching for file changes with StatReloader
+2026-03-31 21:32:40,057 [WARNING] django.request log Not Found: /
+2026-03-31 21:33:15,713 [INFO] capture views Start task attempt - task_id: 6, task_name: 未命名任务, current_status: stopped
+2026-03-31 21:33:15,766 [INFO] capture views Task started successfully - task_id: 6, process_id: 51100, port: 9205
+2026-03-31 21:33:30,766 [INFO] capture views Stop task attempt - task_id: 6, task_name: 未命名任务, current_status: running
+2026-03-31 21:33:31,131 [INFO] capture views Task stopped successfully - task_id: 6
+2026-03-31 21:37:54,767 [INFO] capture views Start task attempt - task_id: 6, task_name: 未命名任务, current_status: stopped
+2026-03-31 21:37:54,811 [INFO] capture views Task started successfully - task_id: 6, process_id: 41396, port: 9205
+2026-03-31 21:37:59,871 [INFO] capture views Stop task attempt - task_id: 6, task_name: 未命名任务, current_status: running
+2026-03-31 21:38:00,308 [INFO] capture views Task stopped successfully - task_id: 6
+2026-03-31 21:46:28,800 [INFO] capture views Start task attempt - task_id: 6, task_name: 未命名任务, current_status: stopped
+2026-03-31 21:46:28,838 [INFO] capture views Task started successfully - task_id: 6, process_id: 49432, port: 9205
+2026-03-31 21:46:49,681 [INFO] capture views Stop task attempt - task_id: 6, task_name: 未命名任务, current_status: running
+2026-03-31 21:46:50,061 [INFO] capture views Task stopped successfully - task_id: 6
+2026-03-31 21:51:33,929 [INFO] django.utils.autoreload autoreload Watching for file changes with StatReloader
+2026-03-31 21:51:34,907 [WARNING] django.request log Not Found: /
+2026-03-31 21:52:04,286 [INFO] capture views Start task attempt - task_id: 4, task_name: 未命名任务, current_status: stopped
+2026-03-31 21:52:04,331 [INFO] capture views Task started successfully - task_id: 4, process_id: 36068, port: 9344
+2026-03-31 21:52:09,466 [INFO] capture views Stop task attempt - task_id: 4, task_name: 未命名任务, current_status: running
+2026-03-31 21:52:09,861 [INFO] capture views Task stopped successfully - task_id: 4
+2026-03-31 21:52:11,606 [INFO] capture views Start task attempt - task_id: 6, task_name: 未命名任务, current_status: stopped
+2026-03-31 21:52:11,644 [INFO] capture views Task started successfully - task_id: 6, process_id: 51592, port: 9205
+2026-03-31 22:01:58,809 [INFO] capture views Stop task attempt - task_id: 6, task_name: 未命名任务, current_status: running
+2026-03-31 22:01:59,167 [INFO] capture views Task stopped successfully - task_id: 6
+2026-03-31 22:04:25,311 [INFO] django.utils.autoreload autoreload Watching for file changes with StatReloader
+2026-03-31 22:04:26,240 [WARNING] django.request log Not Found: /
+2026-03-31 22:04:42,829 [INFO] capture views Start task attempt - task_id: 6, task_name: 未命名任务, current_status: stopped
+2026-03-31 22:04:42,873 [INFO] capture views Task started successfully - task_id: 6, process_id: 51016, port: 9205
+2026-03-31 22:19:08,168 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-03-31 22:20:16,231 [INFO] capture views Stop task attempt - task_id: 6, task_name: 未命名任务, current_status: running
+2026-03-31 22:20:16,702 [INFO] capture views Task stopped successfully - task_id: 6
+2026-03-31 22:20:18,471 [INFO] capture views Start task attempt - task_id: 6, task_name: 未命名任务, current_status: stopped
+2026-03-31 22:20:18,510 [INFO] capture views Task started successfully - task_id: 6, process_id: 52164, port: 9205
+2026-03-31 22:28:32,738 [INFO] capture views Login attempt - username: 1234
+2026-03-31 22:28:33,208 [INFO] capture views Login successful - user_id: 3, username: 1234
+2026-03-31 22:28:52,097 [INFO] capture views Stop task attempt - task_id: 6, task_name: 未命名任务, current_status: running
+2026-03-31 22:28:52,476 [INFO] capture views Task stopped successfully - task_id: 6
+2026-03-31 22:28:53,528 [INFO] capture views Start task attempt - task_id: 6, task_name: 未命名任务, current_status: stopped
+2026-03-31 22:28:53,568 [INFO] capture views Task started successfully - task_id: 6, process_id: 27868, port: 9205
+2026-03-31 22:29:21,997 [INFO] capture views Stop task attempt - task_id: 6, task_name: 未命名任务, current_status: running
+2026-03-31 22:29:22,399 [INFO] capture views Task stopped successfully - task_id: 6
+2026-03-31 22:29:25,429 [INFO] capture views Start task attempt - task_id: 6, task_name: 未命名任务, current_status: stopped
+2026-03-31 22:29:25,470 [INFO] capture views Task started successfully - task_id: 6, process_id: 27888, port: 9205
+2026-03-31 22:31:42,789 [INFO] capture views Capture task created - task_id: 7, name: 123, port: 9234
+2026-03-31 22:31:53,180 [INFO] capture views Capture task created - task_id: 8, name: 测试测试, port: 9855
+2026-03-31 22:39:44,998 [DEBUG] capture views Rule test request - rule_id: None, test_request: {'url': 'https://example.com/api/test', 'method': 'GET', 'headers': {}, 'status_code': 200}
+2026-03-31 22:39:45,000 [WARNING] capture views Rule test failed - missing rule_id or inline conditions/actions
+2026-03-31 22:39:45,001 [WARNING] django.request log Bad Request: /api/rules/test/
+2026-03-31 23:02:46,227 [WARNING] django.request log Bad Request: /api/requests/
+2026-03-31 23:05:42,801 [WARNING] django.request log Bad Request: /api/requests/
+2026-03-31 23:05:49,176 [WARNING] django.request log Bad Request: /api/requests/
+2026-03-31 23:05:52,626 [WARNING] django.request log Bad Request: /api/requests/
+2026-03-31 23:16:07,151 [INFO] django.utils.autoreload autoreload Watching for file changes with StatReloader
+2026-03-31 23:16:08,401 [WARNING] django.request log Not Found: /
+2026-03-31 23:17:09,439 [INFO] capture views Stop task attempt - task_id: 6, task_name: 未命名任务, current_status: running
+2026-03-31 23:17:09,798 [INFO] capture views Task stopped successfully - task_id: 6
+2026-03-31 23:17:11,695 [INFO] capture views Start task attempt - task_id: 6, task_name: 未命名任务, current_status: stopped
+2026-03-31 23:17:11,733 [INFO] capture views Task started successfully - task_id: 6, process_id: 44504, port: 9205
+2026-03-31 23:17:22,946 [INFO] capture views Stop task attempt - task_id: 6, task_name: 未命名任务, current_status: running
+2026-03-31 23:17:23,298 [INFO] capture views Task stopped successfully - task_id: 6
+2026-03-31 23:17:38,701 [INFO] capture views Start task attempt - task_id: 6, task_name: 未命名任务, current_status: stopped
+2026-03-31 23:17:38,735 [INFO] capture views Task started successfully - task_id: 6, process_id: 35356, port: 9205
+2026-03-31 23:17:46,874 [WARNING] django.request log Bad Request: /api/requests/
+2026-03-31 23:24:26,543 [INFO] capture views Stop task attempt - task_id: 6, task_name: 未命名任务, current_status: running
+2026-03-31 23:24:26,950 [INFO] capture views Task stopped successfully - task_id: 6
+2026-04-02 20:10:28,770 [INFO] django.utils.autoreload autoreload Watching for file changes with StatReloader
+2026-04-02 20:14:01,266 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-04-02 20:14:04,219 [INFO] capture views User logged out - username: anonymous
+2026-04-02 20:14:18,117 [INFO] capture views Login attempt - username: 1234
+2026-04-02 20:14:18,569 [INFO] capture views Login successful - user_id: 3, username: 1234
+2026-04-02 20:15:05,321 [INFO] capture views Start task attempt - task_id: 6, task_name: 未命名任务, current_status: stopped
+2026-04-02 20:15:05,410 [INFO] capture views Task started successfully - task_id: 6, process_id: 2088, port: 9205
+2026-04-02 20:15:38,351 [ERROR] django.request log Internal Server Error: /api/requests/
+Traceback (most recent call last):
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\backends\utils.py", line 89, in _execute
+    return self.cursor.execute(sql, params)
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\backends\mysql\base.py", line 75, in execute
+    return self.cursor.execute(query, args)
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\pymysql\cursors.py", line 153, in execute
+    result = self._query(query)
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\pymysql\cursors.py", line 322, in _query
+    conn.query(q)
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\pymysql\connections.py", line 575, in query
+    self._affected_rows = self._read_query_result(unbuffered=unbuffered)
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\pymysql\connections.py", line 826, in _read_query_result
+    result.read()
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\pymysql\connections.py", line 1203, in read
+    first_packet = self.connection._read_packet()
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\pymysql\connections.py", line 782, in _read_packet
+    packet.raise_for_error()
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\pymysql\protocol.py", line 219, in raise_for_error
+    err.raise_mysql_exception(self._data)
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\pymysql\err.py", line 150, in raise_mysql_exception
+    raise errorclass(errno, errval)
+pymysql.err.IntegrityError: (1048, "Column 'task_id' cannot be null")
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\django\views\decorators\csrf.py", line 56, in wrapper_view
+    return view_func(*args, **kwargs)
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\rest_framework\viewsets.py", line 125, in view
+    return self.dispatch(request, *args, **kwargs)
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\rest_framework\views.py", line 515, in dispatch
+    response = self.handle_exception(exc)
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\rest_framework\views.py", line 475, in handle_exception
+    self.raise_uncaught_exception(exc)
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\rest_framework\views.py", line 486, in raise_uncaught_exception
+    raise exc
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\rest_framework\views.py", line 512, in dispatch
+    response = handler(request, *args, **kwargs)
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\rest_framework\mixins.py", line 19, in create
+    self.perform_create(serializer)
+  File "G:\py_program\bishe\backend\capture_project\capture\views.py", line 186, in perform_create
+    saved_req = serializer.save()
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\rest_framework\serializers.py", line 210, in save
+    self.instance = self.create(validated_data)
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\rest_framework\serializers.py", line 991, in create
+    instance = ModelClass._default_manager.create(**validated_data)
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\models\query.py", line 658, in create
+    obj.save(force_insert=True, using=self.db)
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\models\base.py", line 814, in save
+    self.save_base(
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\models\base.py", line 877, in save_base
+    updated = self._save_table(
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\models\base.py", line 1020, in _save_table
+    results = self._do_insert(
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\models\base.py", line 1061, in _do_insert
+    return manager._insert(
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\models\query.py", line 1805, in _insert
+    return query.get_compiler(using=using).execute_sql(returning_fields)
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\models\sql\compiler.py", line 1822, in execute_sql
+    cursor.execute(sql, params)
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\backends\utils.py", line 102, in execute
+    return super().execute(sql, params)
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\backends\utils.py", line 67, in execute
+    return self._execute_with_wrappers(
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\backends\utils.py", line 80, in _execute_with_wrappers
+    return executor(sql, params, many, context)
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\backends\utils.py", line 84, in _execute
+    with self.db.wrap_database_errors:
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\utils.py", line 91, in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\backends\utils.py", line 89, in _execute
+    return self.cursor.execute(sql, params)
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\django\db\backends\mysql\base.py", line 75, in execute
+    return self.cursor.execute(query, args)
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\pymysql\cursors.py", line 153, in execute
+    result = self._query(query)
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\pymysql\cursors.py", line 322, in _query
+    conn.query(q)
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\pymysql\connections.py", line 575, in query
+    self._affected_rows = self._read_query_result(unbuffered=unbuffered)
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\pymysql\connections.py", line 826, in _read_query_result
+    result.read()
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\pymysql\connections.py", line 1203, in read
+    first_packet = self.connection._read_packet()
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\pymysql\connections.py", line 782, in _read_packet
+    packet.raise_for_error()
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\pymysql\protocol.py", line 219, in raise_for_error
+    err.raise_mysql_exception(self._data)
+  File "C:\Users\林知愚\AppData\Local\Programs\Python\Python310\lib\site-packages\pymysql\err.py", line 150, in raise_mysql_exception
+    raise errorclass(errno, errval)
+django.db.utils.IntegrityError: (1048, "Column 'task_id' cannot be null")
+2026-04-02 20:17:19,185 [INFO] django.utils.autoreload autoreload G:\py_program\bishe\backend\capture_project\capture\serializers.py changed, reloading.
+2026-04-02 20:17:19,976 [INFO] django.utils.autoreload autoreload Watching for file changes with StatReloader
+2026-04-02 20:18:01,317 [INFO] capture views Saved request created - request_id: 1, url: https://www.baidu.com/?tn=68018901_16_pg, method: GET
+2026-04-02 20:18:57,481 [INFO] capture views Request replay attempt - request_id: 1, method: GET, url: https://www.baidu.com/?tn=68018901_16_pg
+2026-04-02 20:18:57,620 [ERROR] capture views Request replay failed - request_id: 1, error: HTTPSConnectionPool(host='www.baidu.com', port=443): Max retries exceeded with url: /?tn=68018901_16_pg (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:997)')))
+2026-04-02 20:18:57,622 [ERROR] django.request log Internal Server Error: /api/requests/1/replay/
+2026-04-02 20:44:05,824 [INFO] django.utils.autoreload autoreload G:\py_program\bishe\backend\capture_project\capture\models.py changed, reloading.
+2026-04-02 20:44:06,626 [INFO] django.utils.autoreload autoreload Watching for file changes with StatReloader
+2026-04-02 20:44:11,254 [INFO] django.utils.autoreload autoreload G:\py_program\bishe\backend\capture_project\capture\serializers.py changed, reloading.
+2026-04-02 20:44:12,028 [INFO] django.utils.autoreload autoreload Watching for file changes with StatReloader
+2026-04-02 20:44:25,151 [INFO] django.utils.autoreload autoreload G:\py_program\bishe\backend\capture_project\capture\models.py changed, reloading.
+2026-04-02 20:44:25,992 [INFO] django.utils.autoreload autoreload Watching for file changes with StatReloader
+2026-04-02 20:53:01,743 [INFO] capture views Request replay attempt - request_id: 1, method: GET, url: https://www.baidu.com/?tn=68018901_16_pg
+2026-04-02 20:53:01,923 [INFO] capture views Request replayed successfully - request_id: 1, original_status: 200, replay_status: 200
+2026-04-02 20:53:19,518 [INFO] capture views Saved request deleted - request_id: 1
+2026-04-02 20:53:31,059 [INFO] capture views Stop task attempt - task_id: 6, task_name: 未命名任务, current_status: running
+2026-04-02 20:53:31,641 [INFO] capture views Task stopped successfully - task_id: 6
+2026-04-02 20:53:33,749 [INFO] capture views Start task attempt - task_id: 6, task_name: 未命名任务, current_status: stopped
+2026-04-02 20:53:33,788 [INFO] capture views Task started successfully - task_id: 6, process_id: 24492, port: 9205
+2026-04-02 20:53:51,708 [INFO] capture views Stop task attempt - task_id: 6, task_name: 未命名任务, current_status: running
+2026-04-02 20:53:51,961 [INFO] capture views Task stopped successfully - task_id: 6
+2026-04-02 20:53:53,122 [INFO] capture views Start task attempt - task_id: 6, task_name: 未命名任务, current_status: stopped
+2026-04-02 20:53:53,159 [INFO] capture views Task started successfully - task_id: 6, process_id: 29580, port: 9205
+2026-04-02 20:54:07,429 [INFO] capture views Stop task attempt - task_id: 6, task_name: 未命名任务, current_status: running
+2026-04-02 20:54:07,693 [INFO] capture views Task stopped successfully - task_id: 6
+2026-04-02 20:54:49,686 [INFO] capture views Start task attempt - task_id: 6, task_name: 未命名任务, current_status: stopped
+2026-04-02 20:54:49,728 [INFO] capture views Task started successfully - task_id: 6, process_id: 14812, port: 9205
+2026-04-02 20:55:53,216 [INFO] capture views Saved request created - request_id: 2, url: https://cn.bing.com/fd/auth/signin/v2?action=header, method: GET
+2026-04-02 20:56:49,363 [INFO] capture views Saved request created - request_id: 3, url: https://chat.baidu.com/aichat/api/messages/conf?tk=YzI5OWQyZDV8fDE3NzUxMzQ1NTY0ODV8MHhkOTcyMjJlMjAwNThhY2I0-0xd97222e20058acb4&from=result_page, method: GET
+2026-04-02 20:56:55,913 [INFO] capture views Request replay attempt - request_id: 3, method: GET, url: https://chat.baidu.com/aichat/api/messages/conf?tk=YzI5OWQyZDV8fDE3NzUxMzQ1NTY0ODV8MHhkOTcyMjJlMjAwNThhY2I0-0xd97222e20058acb4&from=result_page
+2026-04-02 20:56:56,007 [ERROR] capture views Request replay failed - request_id: 3, error: HTTPSConnectionPool(host='chat.baidu.com', port=443): Max retries exceeded with url: /aichat/api/messages/conf?tk=YzI5OWQyZDV8fDE3NzUxMzQ1NTY0ODV8MHhkOTcyMjJlMjAwNThhY2I0-0xd97222e20058acb4&from=result_page (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:997)')))
+2026-04-02 20:56:56,013 [ERROR] django.request log Internal Server Error: /api/requests/3/replay/
+2026-04-02 20:57:28,552 [INFO] capture views Request replay attempt - request_id: 3, method: GET, url: https://chat.baidu.com/aichat/api/messages/conf?tk=YzI5OWQyZDV8fDE3NzUxMzQ1NTY0ODV8MHhkOTcyMjJlMjAwNThhY2I0-0xd97222e20058acb4&from=result_page
+2026-04-02 20:57:28,680 [ERROR] capture views Request replay failed - request_id: 3, error: HTTPSConnectionPool(host='chat.baidu.com', port=443): Max retries exceeded with url: /aichat/api/messages/conf?tk=YzI5OWQyZDV8fDE3NzUxMzQ1NTY0ODV8MHhkOTcyMjJlMjAwNThhY2I0-0xd97222e20058acb4&from=result_page (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:997)')))
+2026-04-02 20:57:28,682 [ERROR] django.request log Internal Server Error: /api/requests/3/replay/
+2026-04-02 20:58:07,456 [INFO] django.utils.autoreload autoreload G:\py_program\bishe\backend\capture_project\capture\views.py changed, reloading.
+2026-04-02 20:58:08,278 [INFO] django.utils.autoreload autoreload Watching for file changes with StatReloader
+2026-04-02 20:59:12,901 [INFO] capture views Request replay attempt - request_id: 3, method: GET, url: https://chat.baidu.com/aichat/api/messages/conf?tk=YzI5OWQyZDV8fDE3NzUxMzQ1NTY0ODV8MHhkOTcyMjJlMjAwNThhY2I0-0xd97222e20058acb4&from=result_page
+2026-04-02 20:59:17,921 [INFO] capture views Request replayed successfully - request_id: 3, original_status: 200, replay_status: 200
+2026-04-02 21:07:02,000 [INFO] capture views Request replay attempt - request_id: 3, method: GET, url: https://chat.baidu.com/aichat/api/messages/conf?tk=YzI5OWQyZDV8fDE3NzUxMzQ1NTY0ODV8MHhkOTcyMjJlMjAwNThhY2I0-0xd97222e20058acb4&from=result_page
+2026-04-02 21:07:03,295 [INFO] capture views Request replayed successfully - request_id: 3, original_status: 200, replay_status: 200
+2026-04-02 21:07:27,583 [INFO] capture views Request replay attempt - request_id: 2, method: GET, url: https://cn.bing.com/fd/auth/signin/v2?action=header
+2026-04-02 21:07:27,912 [INFO] capture views Request replayed successfully - request_id: 2, original_status: 200, replay_status: 200
+2026-04-02 21:08:04,644 [INFO] capture views Saved request created - request_id: 4, url: https://www.baidu.com/s?ie=utf-8&newi=1&mod=1&isbd=1&isid=7A7F541D5B776855&wd=%E9%87%8D%E6%94%BE&rsv_spt=1&rsv_iqid=0xd97222e20058acb4&issp=1&f=8&rsv_bp=1&rsv_idx=2&ie=utf-8&tn=68018901_16_pg&rsv_enter=1&rsv_dl=tb&rsv_sug3=4&rsv_btype=i&inputT=1818&rsv_sug4=1940&rsv_sid=63141_65590_67862_67889_68051_67986_68003_68148_68147_68144_68139_68165_68196_68220_68264_68297_68335_68379_68422_68435_68448_68511_68540_68550_68517_68593_68615_68624_68606_68602_68701_68685_68678_68717_68724_68544_68776_68799_68872&_ss=1&clist=&hsug=&f4s=1&csor=2&_cr1=36835, method: GET
+2026-04-02 21:08:09,159 [INFO] capture views Request replay attempt - request_id: 2, method: GET, url: https://cn.bing.com/fd/auth/signin/v2?action=header
+2026-04-02 21:08:09,532 [INFO] capture views Request replayed successfully - request_id: 2, original_status: 200, replay_status: 200
+2026-04-02 21:08:17,904 [INFO] capture views Request replay attempt - request_id: 4, method: GET, url: https://www.baidu.com/s?ie=utf-8&newi=1&mod=1&isbd=1&isid=7A7F541D5B776855&wd=%E9%87%8D%E6%94%BE&rsv_spt=1&rsv_iqid=0xd97222e20058acb4&issp=1&f=8&rsv_bp=1&rsv_idx=2&ie=utf-8&tn=68018901_16_pg&rsv_enter=1&rsv_dl=tb&rsv_sug3=4&rsv_btype=i&inputT=1818&rsv_sug4=1940&rsv_sid=63141_65590_67862_67889_68051_67986_68003_68148_68147_68144_68139_68165_68196_68220_68264_68297_68335_68379_68422_68435_68448_68511_68540_68550_68517_68593_68615_68624_68606_68602_68701_68685_68678_68717_68724_68544_68776_68799_68872&_ss=1&clist=&hsug=&f4s=1&csor=2&_cr1=36835
+2026-04-02 21:08:18,921 [INFO] capture views Request replayed successfully - request_id: 4, original_status: 200, replay_status: 200
+2026-04-02 21:09:22,048 [INFO] django.utils.autoreload autoreload G:\py_program\bishe\backend\capture_project\capture\views.py changed, reloading.
+2026-04-02 21:09:22,859 [INFO] django.utils.autoreload autoreload Watching for file changes with StatReloader
+2026-04-02 21:12:31,533 [INFO] django.utils.autoreload autoreload G:\py_program\bishe\backend\capture_project\capture\views.py changed, reloading.
+2026-04-02 21:12:32,343 [INFO] django.utils.autoreload autoreload Watching for file changes with StatReloader
+2026-04-02 21:13:40,875 [WARNING] django.request log Bad Request: /api/rules/
+2026-04-02 21:13:43,887 [WARNING] django.request log Bad Request: /api/rules/
+2026-04-02 21:17:30,895 [INFO] django.utils.autoreload autoreload G:\py_program\bishe\backend\capture_project\capture\serializers.py changed, reloading.
+2026-04-02 21:17:31,677 [INFO] django.utils.autoreload autoreload Watching for file changes with StatReloader
+2026-04-02 21:18:45,757 [INFO] django.utils.autoreload autoreload G:\py_program\bishe\backend\capture_project\capture\rule_validator.py changed, reloading.
+2026-04-02 21:18:46,529 [INFO] django.utils.autoreload autoreload Watching for file changes with StatReloader
+2026-04-02 21:22:07,371 [WARNING] django.request log Unauthorized: /api/rules/
+2026-04-02 21:22:33,167 [INFO] capture views Login attempt - username: 1234
+2026-04-02 21:22:33,628 [INFO] capture views Login successful - user_id: 3, username: 1234
+2026-04-02 21:22:48,998 [WARNING] django.request log Bad Request: /api/rules/
+2026-04-02 21:23:03,952 [WARNING] django.request log Bad Request: /api/rules/
+2026-04-02 21:24:12,302 [INFO] django.utils.autoreload autoreload G:\py_program\bishe\backend\capture_project\capture\serializers.py changed, reloading.
+2026-04-02 21:24:13,089 [INFO] django.utils.autoreload autoreload Watching for file changes with StatReloader
+2026-04-02 21:24:59,353 [INFO] django.utils.autoreload autoreload G:\py_program\bishe\backend\capture_project\capture\serializers.py changed, reloading.
+2026-04-02 21:25:00,130 [INFO] django.utils.autoreload autoreload Watching for file changes with StatReloader
+2026-04-02 21:25:34,601 [INFO] django.utils.autoreload autoreload G:\py_program\bishe\backend\capture_project\capture\serializers.py changed, reloading.
+2026-04-02 21:25:35,381 [INFO] django.utils.autoreload autoreload Watching for file changes with StatReloader
+2026-04-02 21:26:09,959 [INFO] django.utils.autoreload autoreload G:\py_program\bishe\backend\capture_project\capture\rule_validator.py changed, reloading.
+2026-04-02 21:26:10,765 [INFO] django.utils.autoreload autoreload Watching for file changes with StatReloader
+2026-04-02 21:26:30,314 [INFO] django.utils.autoreload autoreload G:\py_program\bishe\backend\capture_project\capture\serializers.py changed, reloading.
+2026-04-02 21:26:31,270 [INFO] django.utils.autoreload autoreload Watching for file changes with StatReloader
+2026-04-02 21:26:35,836 [INFO] django.utils.autoreload autoreload G:\py_program\bishe\backend\capture_project\capture\serializers.py changed, reloading.
+2026-04-02 21:26:36,775 [INFO] django.utils.autoreload autoreload Watching for file changes with StatReloader
+2026-04-02 21:26:44,115 [INFO] django.utils.autoreload autoreload G:\py_program\bishe\backend\capture_project\capture\serializers.py changed, reloading.
+2026-04-02 21:26:44,957 [INFO] django.utils.autoreload autoreload Watching for file changes with StatReloader
+2026-04-02 21:27:47,905 [WARNING] django.request log Bad Request: /api/rules/
+2026-04-02 21:28:02,590 [WARNING] django.request log Bad Request: /api/rules/
+2026-04-02 21:30:56,551 [INFO] django.utils.autoreload autoreload G:\py_program\bishe\backend\capture_project\capture\rule_validator.py changed, reloading.
+2026-04-02 21:30:57,338 [INFO] django.utils.autoreload autoreload Watching for file changes with StatReloader
+2026-04-02 21:31:07,226 [INFO] django.utils.autoreload autoreload G:\py_program\bishe\backend\capture_project\capture\rule_validator.py changed, reloading.
+2026-04-02 21:31:08,003 [INFO] django.utils.autoreload autoreload Watching for file changes with StatReloader
+2026-04-02 21:32:53,847 [INFO] capture views Intercept rule created - rule_id: 2, name: 百度, user: 1234
+2026-04-02 21:42:39,315 [INFO] django.utils.autoreload autoreload Watching for file changes with StatReloader
+2026-04-02 21:42:40,476 [WARNING] django.request log Not Found: /
+2026-04-02 22:00:00,587 [INFO] django.utils.autoreload autoreload Watching for file changes with StatReloader
+2026-04-02 22:00:01,371 [WARNING] django.request log Not Found: /
+2026-04-02 22:11:01,519 [INFO] django.utils.autoreload autoreload Watching for file changes with StatReloader
+2026-04-02 22:11:03,009 [WARNING] django.request log Not Found: /
+2026-04-02 22:21:27,835 [INFO] django.utils.autoreload autoreload Watching for file changes with StatReloader
+2026-04-02 22:24:37,501 [WARNING] django.request log Unauthorized: /api/tasks/
+2026-04-02 22:24:39,966 [INFO] capture views Stop task attempt - task_id: 6, task_name: 未命名任务, current_status: running
+2026-04-02 22:24:40,175 [INFO] capture views Task stopped successfully - task_id: 6
+2026-04-02 22:24:44,998 [INFO] capture views Start task attempt - task_id: 6, task_name: 未命名任务, current_status: stopped
+2026-04-02 22:24:45,215 [INFO] capture views Task started successfully - task_id: 6, process_id: 4600, port: 9205
+2026-04-02 22:24:51,331 [INFO] capture views Stop task attempt - task_id: 6, task_name: 未命名任务, current_status: running
+2026-04-02 22:24:51,539 [INFO] capture views Task stopped successfully - task_id: 6
+2026-04-02 22:24:52,442 [INFO] capture views Start task attempt - task_id: 6, task_name: 未命名任务, current_status: stopped
+2026-04-02 22:24:52,475 [INFO] capture views Task started successfully - task_id: 6, process_id: 18292, port: 9205
+2026-04-02 22:26:52,076 [INFO] capture views Intercept rule created - rule_id: 3, name: 123, user: anonymous
+2026-04-02 22:27:25,971 [INFO] capture views Stop task attempt - task_id: 6, task_name: 未命名任务, current_status: running
+2026-04-02 22:27:26,176 [INFO] capture views Task stopped successfully - task_id: 6
+2026-04-02 22:27:41,452 [INFO] capture views Start task attempt - task_id: 6, task_name: 未命名任务, current_status: stopped
+2026-04-02 22:27:41,491 [INFO] capture views Task started successfully - task_id: 6, process_id: 14932, port: 9205
+2026-04-02 22:29:34,135 [INFO] capture views Stop task attempt - task_id: 6, task_name: 未命名任务, current_status: running
+2026-04-02 22:29:34,438 [INFO] capture views Task stopped successfully - task_id: 6
+2026-04-02 22:32:52,699 [INFO] capture views Start task attempt - task_id: 6, task_name: 未命名任务, current_status: stopped
+2026-04-02 22:32:52,737 [INFO] capture views Task started successfully - task_id: 6, process_id: 2764, port: 9205
+2026-04-02 22:34:48,003 [INFO] capture views Stop task attempt - task_id: 6, task_name: 未命名任务, current_status: running
+2026-04-02 22:34:48,212 [INFO] capture views Task stopped successfully - task_id: 6
+2026-04-02 22:34:49,336 [INFO] capture views Start task attempt - task_id: 6, task_name: 未命名任务, current_status: stopped
+2026-04-02 22:34:49,370 [INFO] capture views Task started successfully - task_id: 6, process_id: 6484, port: 9205
+2026-04-02 22:34:56,688 [INFO] capture views Stop task attempt - task_id: 6, task_name: 未命名任务, current_status: running
+2026-04-02 22:34:56,878 [INFO] capture views Task stopped successfully - task_id: 6

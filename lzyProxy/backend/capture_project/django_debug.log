@@ -1,0 +1,9 @@
+2026-03-30 13:38:22,127 [INFO] Watching for file changes with StatReloader
+Performing system checks...
+
+System check identified no issues (0 silenced).
+March 30, 2026 - 13:38:36
+Django version 4.2.8, using settings 'capture_project.settings'
+Starting development server at http://0.0.0.0:8000/
+Quit the server with CTRL-BREAK.
+
