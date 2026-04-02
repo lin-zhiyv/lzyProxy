@@ -1,0 +1,179 @@
+@import './base.css';
+
+/* === GLOBAL GLASSMORPHISM STYLES === */
+
+#app {
+  min-height: 100vh;
+  width: 100%;
+}
+
+/* Body with gradient background */
+body {
+  min-height: 100vh;
+  background: linear-gradient(135deg, var(--glass-bg-start) 0%, var(--glass-bg-end) 100%);
+  background-attachment: fixed;
+  color: var(--glass-text-primary);
+}
+
+/* === GLASS CARD CLASS === */
+.glass-card {
+  background: var(--glass-surface-light);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid var(--glass-border-light);
+  border-radius: 16px;
+  box-shadow: var(--glass-shadow);
+  transition: all 0.3s ease;
+}
+
+.glass-card:hover {
+  box-shadow: var(--glass-shadow-hover);
+  border-color: var(--glass-border-light);
+}
+
+/* === GLASS BUTTON VARIANT === */
+.glass-button {
+  background: var(--glass-surface-medium);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1px solid var(--glass-border-medium);
+  border-radius: 8px;
+  color: var(--glass-text-primary);
+  transition: all 0.3s ease;
+}
+
+.glass-button:hover {
+  background: var(--glass-surface-light);
+  border-color: var(--glass-border-light);
+}
+
+/* === NAVBAR STYLES === */
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: var(--navbar-height);
+  background: var(--glass-surface-medium);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-bottom: 1px solid var(--glass-border-medium);
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  padding: 0 24px;
+}
+
+.navbar-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--glass-text-primary);
+  text-decoration: none;
+}
+
+.navbar-links {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-left: 48px;
+}
+
+.navbar-link {
+  padding: 8px 16px;
+  border-radius: 8px;
+  color: var(--glass-text-secondary);
+  text-decoration: none;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.navbar-link:hover,
+.navbar-link.active {
+  background: var(--glass-surface-light);
+  color: var(--glass-text-primary);
+}
+
+.navbar-link.active {
+  background: var(--glass-accent);
+  color: #ffffff;
+}
+
+.navbar-user {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+/* === PAGE LAYOUT === */
+.page-container {
+  padding-top: calc(var(--navbar-height) + 24px);
+  padding-left: 24px;
+  padding-right: 24px;
+  padding-bottom: 24px;
+  min-height: 100vh;
+}
+
+.page-content {
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+/* === GLASS INPUT STYLES === */
+.glass-input {
+  background: var(--glass-surface-dark);
+  border: 1px solid var(--glass-border-medium);
+  border-radius: 8px;
+  color: var(--glass-text-primary);
+  padding: 10px 14px;
+  transition: all 0.3s ease;
+}
+
+.glass-input:focus {
+  outline: none;
+  border-color: var(--glass-accent);
+  background: var(--glass-surface-medium);
+}
+
+.glass-input::placeholder {
+  color: var(--glass-text-muted);
+}
+
+/* === RESPONSIVE DESIGN === */
+@media (max-width: 768px) {
+  .navbar-links {
+    display: none;
+  }
+
+  .page-container {
+    padding-top: calc(var(--navbar-height) + 16px);
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+}
+
+/* === GLOBAL TEXT SELECTION === */
+::selection {
+  background: rgba(96, 165, 250, 0.4);
+  color: #ffffff;
+}
+
+/* === FOCUS VISIBLE FOR ACCESSIBILITY === */
+:focus-visible {
+  outline: 2px solid var(--glass-accent);
+  outline-offset: 2px;
+}
+
+/* === LINK STYLES === */
+a {
+  color: var(--glass-accent);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+a:hover {
+  color: var(--glass-accent-hover);
+}
